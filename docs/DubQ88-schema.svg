@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" font-family="DejaVu Sans, sans-serif">
+<title>DubQ88 — Trajet du signal</title><rect width="1440" height="850" rx="20" fill="#141715"/><path d="M48 25h88" fill="none" stroke="#80dfa4" stroke-width="3" />
+<path d="M136 25h88" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path d="M224 25h88" fill="none" stroke="#ff9076" stroke-width="3" />
+<text x="46" y="83" fill="#ffcc61" font-size="45" font-weight="700" text-anchor="start">DubQ88</text>
+<text x="293" y="81" fill="#fff1d2" font-size="32" font-weight="700" text-anchor="start">Trajet du signal</text>
+<path d="M873 70h52" fill="none" stroke="#fff1d2" stroke-width="3" />
+<path transform="translate(925 70) rotate(0)" d="M0 0L-13 -6V6Z" fill="#fff1d2"/><text x="939" y="76" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="start">Audio</text>
+<path d="M1020 70h52" fill="none" stroke="#80dfa4" stroke-width="3" stroke-dasharray="8 6"/>
+<path transform="translate(1072 70) rotate(0)" d="M0 0L-13 -6V6Z" fill="#80dfa4"/><text x="1086" y="76" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="start">Commande</text>
+<path d="M1240 70h52" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(1292 70) rotate(0)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><text x="1306" y="76" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="start">Écho</text>
+<rect x="48" y="130" width="290" height="214" rx="16" fill="#172d23" stroke="#80dfa4" stroke-width="2"/>
+<text x="193" y="175" text-anchor="middle" fill="#80dfa4" font-weight="700" font-size="38">LFO</text>
+<text x="193" y="204" text-anchor="middle" fill="#d7ddd4" font-weight="700" font-size="17">Oscillateur basse fréquence</text>
+<polyline points="84,241.0 85,240.3 86,239.5 87,238.8 88,238.1 89,237.4 90,236.6 91,235.9 92,235.2 93,234.6 94,233.9 95,233.2 96,232.6 97,231.9 98,231.3 99,230.7 100,230.2 101,229.6 102,229.1 103,228.6 104,228.1 105,227.6 106,227.2 107,226.7 108,226.4 109,226.0 110,225.7 111,225.4 112,225.1 113,224.8 114,224.6 115,224.4 116,224.3 117,224.2 118,224.1 119,224.0 120,224.0 121,224.0 122,224.0 123,224.1 124,224.2 125,224.3 126,224.5 127,224.7 128,224.9 129,225.2 130,225.5 131,225.8 132,226.1 133,226.5 134,226.9 135,227.3 136,227.8 137,228.2 138,228.7 139,229.2 140,229.8 141,230.3 142,230.9 143,231.5 144,232.1 145,232.8 146,233.4 147,234.1 148,234.8 149,235.5 150,236.2 151,236.9 152,237.6 153,238.3 154,239.0 155,239.8 156,240.5 157,241.2 158,242.0 159,242.7 160,243.4 161,244.2 162,244.9 163,245.6 164,246.3 165,247.0 166,247.7 167,248.3 168,249.0 169,249.6 170,250.3 171,250.9 172,251.5 173,252.0 174,252.6 175,253.1 176,253.6 177,254.1 178,254.5 179,255.0 180,255.4 181,255.8 182,256.1 183,256.4 184,256.7 185,257.0 186,257.2 187,257.4 188,257.6 189,257.7 190,257.9 191,257.9 192,258.0 193,258.0 194,258.0 195,257.9 196,257.9 197,257.7 198,257.6 199,257.4 200,257.2 201,257.0 202,256.7 203,256.4 204,256.1 205,255.8 206,255.4 207,255.0 208,254.5 209,254.1 210,253.6 211,253.1 212,252.6 213,252.0 214,251.5 215,250.9 216,250.3 217,249.6 218,249.0 219,248.3 220,247.7 221,247.0 222,246.3 223,245.6 224,244.9 225,244.2 226,243.4 227,242.7 228,242.0 229,241.2 230,240.5 231,239.8 232,239.0 233,238.3 234,237.6 235,236.9 236,236.2 237,235.5 238,234.8 239,234.1 240,233.4 241,232.8 242,232.1 243,231.5 244,230.9 245,230.3 246,229.8 247,229.2 248,228.7 249,228.2 250,227.8 251,227.3 252,226.9 253,226.5 254,226.1 255,225.8 256,225.5 257,225.2 258,224.9 259,224.7 260,224.5 261,224.3 262,224.2 263,224.1 264,224.0 265,224.0 266,224.0 267,224.0 268,224.1 269,224.2 270,224.3 271,224.4 272,224.6 273,224.8 274,225.1 275,225.4 276,225.7 277,226.0 278,226.4 279,226.7 280,227.2 281,227.6 282,228.1 283,228.6 284,229.1 285,229.6 286,230.2 287,230.7 288,231.3 289,231.9 290,232.6 291,233.2 292,233.9 293,234.6 294,235.2 295,235.9 296,236.6 297,237.4 298,238.1 299,238.8 300,239.5 301,240.3 302,241.0" fill="none" stroke="#80dfa4" stroke-width="3.5"/>
+<text x="193" y="295" text-anchor="middle" fill="#80dfa4" font-weight="700" font-size="21">Fait varier la hauteur</text>
+<text x="193" y="324" text-anchor="middle" fill="#d7ddd4" font-weight="400" font-size="16">32 modes · Vitesse et profondeur</text>
+<path d="M338 241H405" fill="none" stroke="#80dfa4" stroke-width="3" stroke-dasharray="8 6"/><path transform="translate(405 241) rotate(0)" d="M0 0L-13 -6V6Z" fill="#80dfa4"/>
+<rect x="405" y="130" width="254" height="260" rx="16" fill="#fff1d2" stroke="#fff1d2" stroke-width="2"/>
+<text x="532" y="181" text-anchor="middle" fill="#191b17" font-weight="700" font-size="43">OSC</text>
+<text x="532" y="211" text-anchor="middle" fill="#191b17" font-weight="700" font-size="20">Oscillateur principal</text>
+<polyline points="428,251.0 429,246.4 430,242.2 431,238.6 432,235.9 433,234.4 434,234.0 435,234.9 436,237.0 437,240.1 438,244.0 439,248.4 440,253.0 441,257.5 442,261.5 443,264.7 444,266.9 445,267.9 446,267.7 447,266.3 448,263.7 449,260.2 450,256.1 451,251.5 452,246.9 453,242.6 454,239.0 455,236.2 456,234.5 457,234.0 458,234.8 459,236.7 460,239.7 461,243.6 462,247.9 463,252.5 464,257.0 465,261.1 466,264.4 467,266.7 468,267.9 469,267.8 470,266.5 471,264.1 472,260.7 473,256.5 474,252.0 475,247.4 476,243.1 477,239.3 478,236.5 479,234.6 480,234.0 481,234.6 482,236.5 483,239.3 484,243.1 485,247.4 486,252.0 487,256.5 488,260.7 489,264.1 490,266.5 491,267.8 492,267.9 493,266.7 494,264.4 495,261.1 496,257.0 497,252.5 498,247.9 499,243.6 500,239.7 501,236.7 502,234.8 503,234.0 504,234.5 505,236.2 506,239.0 507,242.6 508,246.9 509,251.5 510,256.1 511,260.2 512,263.7 513,266.3 514,267.7 515,267.9 516,266.9 517,264.7 518,261.5 519,257.5 520,253.0 521,248.4 522,244.0 523,240.1 524,237.0 525,234.9 526,234.0 527,234.4 528,235.9 529,238.6 530,242.2 531,246.4 532,251.0 533,255.6 534,259.8 535,263.4 536,266.1 537,267.6 538,268.0 539,267.1 540,265.0 541,261.9 542,258.0 543,253.6 544,249.0 545,244.5 546,240.5 547,237.3 548,235.1 549,234.1 550,234.3 551,235.7 552,238.3 553,241.8 554,245.9 555,250.5 556,255.1 557,259.4 558,263.0 559,265.8 560,267.5 561,268.0 562,267.2 563,265.3 564,262.3 565,258.4 566,254.1 567,249.5 568,245.0 569,240.9 570,237.6 571,235.3 572,234.1 573,234.2 574,235.5 575,237.9 576,241.3 577,245.5 578,250.0 579,254.6 580,258.9 581,262.7 582,265.5 583,267.4 584,268.0 585,267.4 586,265.5 587,262.7 588,258.9 589,254.6 590,250.0 591,245.5 592,241.3 593,237.9 594,235.5 595,234.2 596,234.1 597,235.3 598,237.6 599,240.9 600,245.0 601,249.5 602,254.1 603,258.4 604,262.3 605,265.3 606,267.2 607,268.0 608,267.5 609,265.8 610,263.0 611,259.4 612,255.1 613,250.5 614,245.9 615,241.8 616,238.3 617,235.7 618,234.3 619,234.1 620,235.1 621,237.3 622,240.5 623,244.5 624,249.0 625,253.6 626,258.0 627,261.9 628,265.0 629,267.1 630,268.0 631,267.6 632,266.1 633,263.4 634,259.8 635,255.6 636,251.0" fill="none" stroke="#191b17" stroke-width="3.5"/>
+<text x="532" y="314" text-anchor="middle" fill="#191b17" font-weight="700" font-size="25">Produit le son</text>
+<text x="532" y="348" text-anchor="middle" fill="#191b17" font-weight="400" font-size="19">16 formes au choix</text>
+<rect x="48" y="369" width="290" height="78" rx="16" fill="#222722" stroke="#80dfa4" stroke-width="2"/>
+<text x="193" y="401" text-anchor="middle" fill="#80dfa4" font-weight="700" font-size="20">FRÉQUENCE</text>
+<text x="193" y="428" text-anchor="middle" fill="#d7ddd4" font-weight="400" font-size="18">Hauteur cible · Glide</text>
+<path d="M338 408H372V338H405" fill="none" stroke="#80dfa4" stroke-width="3" stroke-dasharray="8 6"/><path transform="translate(405 338) rotate(0)" d="M0 0L-13 -6V6Z" fill="#80dfa4"/>
+<rect x="48" y="472" width="290" height="99" rx="16" fill="#222722" stroke="#80dfa4" stroke-width="2"/>
+<text x="193" y="504" text-anchor="middle" fill="#80dfa4" font-weight="700" font-size="20">LIVE</text>
+<text x="193" y="533" text-anchor="middle" fill="#d7ddd4" font-weight="400" font-size="18">Rise · Dive · Octaves</text>
+<text x="193" y="557" text-anchor="middle" fill="#d7ddd4" font-weight="400" font-size="18">Tape Stop</text>
+<path d="M338 522H385V425H488V390" fill="none" stroke="#80dfa4" stroke-width="3" stroke-dasharray="8 6"/><path transform="translate(488 390) rotate(-90)" d="M0 0L-13 -6V6Z" fill="#80dfa4"/>
+<rect x="736" y="133" width="224" height="70" rx="14" fill="#222722" stroke="#80dfa4" stroke-width="2"/><text x="848" y="161" fill="#80dfa4" font-size="21" font-weight="700" text-anchor="middle">SIRÈNE · LOCK</text>
+<text x="848" y="190" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Burst</text>
+<path d="M848 203V242" fill="none" stroke="#80dfa4" stroke-width="3" stroke-dasharray="8 6"/>
+<path transform="translate(848 242) rotate(90)" d="M0 0L-13 -6V6Z" fill="#80dfa4"/><rect x="736" y="242" width="224" height="118" rx="14" fill="#222722" stroke="#fff1d2" stroke-width="2"/><text x="848" y="280" fill="#fff1d2" font-size="21" font-weight="700" text-anchor="middle">AMPLITUDE</text>
+<text x="848" y="309" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Enveloppe</text>
+<text x="848" y="335" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Chop</text>
+<path d="M659 301H736" fill="none" stroke="#fff1d2" stroke-width="3" />
+<path transform="translate(736 301) rotate(0)" d="M0 0L-13 -6V6Z" fill="#fff1d2"/><circle cx="687" cy="301" r="6" fill="#fff1d2"/><path d="M960 301H1103" fill="none" stroke="#fff1d2" stroke-width="3" />
+<path transform="translate(1103 301) rotate(0)" d="M0 0L-13 -6V6Z" fill="#fff1d2"/><circle cx="1008" cy="301" r="6" fill="#fff1d2"/><text x="1032" y="282" fill="#fff1d2" font-size="16" font-weight="400" text-anchor="middle">Direct</text>
+<circle cx="1132" cy="301" r="29" fill="#242924" stroke="#fff1d2" stroke-width="2"/><text x="1132" y="311" fill="#fff1d2" font-size="32" font-weight="700" text-anchor="middle">+</text>
+<path d="M1161 301H1204" fill="none" stroke="#fff1d2" stroke-width="3" />
+<path transform="translate(1204 301) rotate(0)" d="M0 0L-13 -6V6Z" fill="#fff1d2"/><rect x="1204" y="230" width="196" height="142" rx="14" fill="#222722" stroke="#fff1d2" stroke-width="2"/><text x="1302" y="266" fill="#fff1d2" font-size="21" font-weight="700" text-anchor="middle">RÉVERB</text>
+<text x="1302" y="295" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Ressort</text>
+<text x="1302" y="321" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Déclin   /   Mix</text>
+<text x="1302" y="347" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">+ signal direct</text>
+<path d="M1302 372V444" fill="none" stroke="#fff1d2" stroke-width="3" />
+<path transform="translate(1302 444) rotate(90)" d="M0 0L-13 -6V6Z" fill="#fff1d2"/><rect x="1204" y="444" width="196" height="144" rx="14" fill="#222722" stroke="#fff1d2" stroke-width="2"/><text x="1302" y="481" fill="#fff1d2" font-size="21" font-weight="700" text-anchor="middle">FILTRE</text>
+<text x="1302" y="510" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Passe-bas</text>
+<text x="1302" y="536" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Passe-haut</text>
+<text x="1302" y="562" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Résonance</text>
+<path d="M1302 588V647" fill="none" stroke="#fff1d2" stroke-width="3" />
+<path transform="translate(1302 647) rotate(90)" d="M0 0L-13 -6V6Z" fill="#fff1d2"/><rect x="1204" y="647" width="196" height="110" rx="14" fill="#222722" stroke="#ff9076" stroke-width="2"/><text x="1302" y="681" fill="#ff9076" font-size="21" font-weight="700" text-anchor="middle">VOLUME</text>
+<text x="1302" y="710" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Limiteur</text>
+<text x="1302" y="736" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">AudioTrack</text>
+<text x="1302" y="797" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Mono · 44,1 kHz</text>
+<path d="M687 301V418H640V463" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(640 463) rotate(90)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><rect x="445" y="463" width="246" height="85" rx="14" fill="#222722" stroke="#ffcc61" stroke-width="2"/><text x="568" y="498.5" fill="#ffcc61" font-size="21" font-weight="700" text-anchor="middle">THROW</text>
+<text x="568" y="527.5" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Injection momentanée</text>
+<path d="M691 506H767" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(767 506) rotate(0)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><path d="M1008 301V404H871V452" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(871 452) rotate(90)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><rect x="767" y="452" width="208" height="108" rx="14" fill="#222722" stroke="#ffcc61" stroke-width="2"/><text x="871" y="485" fill="#ffcc61" font-size="21" font-weight="700" text-anchor="middle">DELAY</text>
+<text x="871" y="514" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Temps   /   Sync</text>
+<text x="871" y="540" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Bande</text>
+<path d="M975 506H1024" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(1024 506) rotate(0)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><rect x="1024" y="452" width="148" height="108" rx="14" fill="#222722" stroke="#ffcc61" stroke-width="2"/><text x="1098" y="499" fill="#ffcc61" font-size="21" font-weight="700" text-anchor="middle">ECHO MIX</text>
+<text x="1098" y="528" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Echo Cut</text>
+<path d="M1132 452V330" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(1132 330) rotate(-90)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><path d="M996 506V679H950" fill="none" stroke="#ffcc61" stroke-width="3" />
+<circle cx="996" cy="506" r="6" fill="#ffcc61"/><rect x="686" y="627" width="264" height="104" rx="14" fill="#222722" stroke="#ffcc61" stroke-width="2"/><text x="818" y="658" fill="#ffcc61" font-size="21" font-weight="700" text-anchor="middle">RÉPÉTITIONS</text>
+<text x="818" y="687" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">Feedback filtré</text>
+<text x="818" y="713" fill="#c7c9bc" font-size="17" font-weight="400" text-anchor="middle">ou boucle Freeze</text>
+<path d="M686 679H592V588H800V560" fill="none" stroke="#ffcc61" stroke-width="3" />
+<path transform="translate(800 560) rotate(-90)" d="M0 0L-13 -6V6Z" fill="#ffcc61"/><text x="48" y="622" fill="#ffcc61" font-size="19" font-weight="700" text-anchor="start">BOUCLE D’ÉCHO</text>
+<text x="48" y="663" fill="#c7c9bc" font-size="18" font-weight="400" text-anchor="start">THROW envoie le son de l’OSC avant l’enveloppe.</text>
+<text x="48" y="695" fill="#c7c9bc" font-size="18" font-weight="400" text-anchor="start">FREEZE maintient la boucle sans nouvel apport.</text>
+<text x="48" y="727" fill="#c7c9bc" font-size="18" font-weight="400" text-anchor="start">ECHO CUT coupe uniquement le retour audible.</text>
+</svg>
