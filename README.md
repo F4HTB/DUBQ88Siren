@@ -72,4 +72,4 @@ Si vous appréciez mon travail, vous pouvez m'offrir un café !
 
 [![PayPal](https://img.shields.io/badge/Offrez--moi_un_café-FFDD00?style=for-the-badge&logo=paypal&logoColor=003087)](https://paypal.me/F4HTB)
 
-Merci pour votre soutien ! ❤️
+Merci pour votre soutien ! 
