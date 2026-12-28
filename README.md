@@ -45,3 +45,31 @@ adb -s NUMERO_DE_SERIE install -r DubQ88.apk
 La mise à jour conserve les données si la signature correspond à celle de la version installée.
 
 Si un seul appareil est connecté, `bash construire.sh --installer` compile, installe et lance DubQ88. Avec plusieurs appareils, indiquez la cible avec `ANDROID_SERIAL=NUMERO_DE_SERIE bash construire.sh --installer`.
+
+## ⚖️ Licence
+
+Copyright © 2026 Olivier SCHMITT (F4HTB)
+
+Ce projet est distribué sous licence PolyForm Noncommercial 1.0.0,
+avec une autorisation supplémentaire pour les usages musicaux
+et artistiques.
+
+- ✅ Utilisation personnelle et non commerciale.
+- ✅ Modification et redistribution non commerciales avec attribution.
+- ✅ Utilisation musicale professionnelle et commerciale.
+- ✅ Concerts, DJ sets, productions musicales et vidéos monétisées.
+- ❌ Revente et exploitation commerciale du logiciel sans autorisation,
+  sauf exceptions prévues par la licence.
+
+Consultez le fichier [LICENSE](LICENSE) pour les conditions complètes.
+
+## ☕ Soutenir le projet
+
+DubQ88 Siren est développé sur mon temps libre et distribué
+gratuitement, sans publicité.
+
+Si vous appréciez mon travail, vous pouvez m'offrir un café !
+
+[![PayPal](https://img.shields.io/badge/Offrez--moi_un_café-FFDD00?style=for-the-badge&logo=paypal&logoColor=003087)](https://paypal.me/F4HTB)
+
+Merci pour votre soutien ! ❤️
